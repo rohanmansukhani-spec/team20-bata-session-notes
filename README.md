@@ -9,7 +9,7 @@ Classroom prototype · BUS4-110A Fundamentals of MIS · San José State Universi
 | File | What it is |
 |---|---|
 | [`BATA_Session_Notes_Prototype.ipynb`](BATA_Session_Notes_Prototype.ipynb) | The working Colab prototype, with the real outputs from our run saved in it |
-| [`slides.pdf`](slides.pdf) | The deck for our presentation |
+| [Presentation deck](https://team20slides.netlify.app/) | Our live presentation, built as a web deck |
 | [`images/`](images/) | Workflow diagram and screenshots of real outputs |
 
 > **All data is synthetic.** Every student, tutor and session note was made up for this class. No real BATA students, families or records were used, and no API key is stored in this repo.
